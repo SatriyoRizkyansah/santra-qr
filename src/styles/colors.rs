@@ -1,0 +1,11 @@
+pub const COLOR_BLUE_500: [f32; 3] = [0.239, 0.518, 0.655];     // #3D84A7
+pub const COLOR_BLUE_600: [f32; 3] = [0.278, 0.275, 0.427];     // #47466D
+pub const COLOR_GREEN_500: [f32; 3] = [0.275, 0.804, 0.812];    // #46CDCF
+pub const COLOR_GREEN_600: [f32; 3] = [0.239, 0.518, 0.655];    // #3D84A7
+pub const COLOR_YELLOW_500: [f32; 3] = [0.671, 0.933, 0.847];   // #ABEED8
+pub const COLOR_YELLOW_600: [f32; 3] = [0.275, 0.804, 0.812];   // #46CDCF
+pub const COLOR_TEAL_500: [f32; 3] = [0.239, 0.518, 0.655];     // #3D84A7
+pub const COLOR_TEAL_600: [f32; 3] = [0.278, 0.275, 0.427];     // #47466D
+pub const COLOR_WHITE: [f32; 3] = [1.0, 1.0, 1.0];
+pub const COLOR_BLACK: [f32; 3] = [0.0, 0.0, 0.0];
+pub const COLOR_ERROR: [f32; 3] = [1.0, 0.42, 0.42];
